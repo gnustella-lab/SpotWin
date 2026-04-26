@@ -1,0 +1,2 @@
+# SpotWin
+Spotlight for Windows
